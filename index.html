@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CINEBOOK | Movie Ticket Booking</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                CINE<span>BOOK</span><small> .</small>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#movies">Movies</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#booking">Book Tickets</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#history">My Bookings</a></li>
+                </ul>
+                <a href="#booking" class="btn login-btn ms-lg-3">Book Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 hero-content">
+                    <p class="eyebrow">YOUR CINEMA. YOUR EXPERIENCE.</p>
+
+                    <h1>
+                        Feel Every<br>
+                        <span>Frame.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Discover amazing movies, choose your favourite seats
+                        and experience cinema like never before.
+                    </p>
+
+                    <a href="#movies" class="btn main-btn">
+                        Explore Movies <span>→</span>
+                    </a>
+
+                    <div class="hero-stats">
+                        <div><strong>3D</strong><small>Experience</small></div>
+                        <div><strong>Easy</strong><small>Booking</small></div>
+                        <div><strong>Fast</strong><small>Confirmation</small></div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="screen-scene">
+                        <div class="screen-glow"></div>
+                        <div class="cinema-screen">
+                            <div class="screen-content">
+                                <span>WELCOME TO</span>
+                                <h2>CINEBOOK</h2>
+                                <p>THE SHOW STARTS HERE</p>
+                            </div>
+                        </div>
+                        <div class="screen-base"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- MOVIES -->
+    <section class="container section-space" id="movies">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">NOW SHOWING</p>
+                <h2>Featured Movies</h2>
+            </div>
+
+            <input type="text" id="movieSearch"
+                   class="search-box" placeholder="Search movies...">
+        </div>
+
+        <div class="row g-4" id="movieList">
+
+            <!-- INTERSTELLAR -->
+            <div class="col-md-6 col-lg-4 movie-item">
+                <div class="movie-card">
+                    <div class="poster-wrap">
+                        <img src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+                             alt="Interstellar">
+                        <span class="movie-tag">SCI-FI</span>
+                    </div>
+                    <div class="movie-info">
+                        <h4>Interstellar</h4>
+                        <p>Adventure · 2h 49m</p>
+                        <div class="movie-bottom">
+                            <strong>₹220</strong>
+                            <button type="button" class="btn book-btn"
+                                    onclick="chooseMovie('Interstellar',220)">
+                                Book Now →
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- THE DARK KNIGHT -->
+            <div class="col-md-6 col-lg-4 movie-item">
+                <div class="movie-card">
+                    <div class="poster-wrap">
+                        <img src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+                             alt="The Dark Knight">
+                        <span class="movie-tag">ACTION</span>
+                    </div>
+                    <div class="movie-info">
+                        <h4>The Dark Knight</h4>
+                        <p>Action · 2h 32m</p>
+                        <div class="movie-bottom">
+                            <strong>₹200</strong>
+                            <button type="button" class="btn book-btn"
+                                    onclick="chooseMovie('The Dark Knight',200)">
+                                Book Now →
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DUNE -->
+            <div class="col-md-6 col-lg-4 movie-item">
+                <div class="movie-card">
+                    <div class="poster-wrap">
+                        <img src="https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg"
+                             alt="Dune">
+                        <span class="movie-tag">SCI-FI</span>
+                    </div>
+                    <div class="movie-info">
+                        <h4>Dune</h4>
+                        <p>Adventure · 2h 35m</p>
+                        <div class="movie-bottom">
+                            <strong>₹180</strong>
+                            <button type="button" class="btn book-btn"
+                                    onclick="chooseMovie('Dune',180)">
+                                Book Now →
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BOOKING SECTION -->
+    <section class="booking-section section-space" id="booking">
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">RESERVE YOUR EXPERIENCE</p>
+                    <h2>Book Your Tickets</h2>
+                </div>
+            </div>
+
+            <div class="booking-layout">
+
+                <div class="booking-main">
+
+                    <!-- THEATRE AND SHOWTIME -->
+                    <div class="booking-selectors">
+
+                        <div>
+                            <label for="theatre">Select Theatre</label>
+                            <select id="theatre">
+                                <option value="CineMax - Mumbai">CineMax - Mumbai</option>
+                                <option value="PVR Cinemas - Thane">PVR Cinemas - Thane</option>
+                                <option value="INOX - Navi Mumbai">INOX - Navi Mumbai</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="showtime">Select Showtime</label>
+                            <select id="showtime">
+                                <option value="10:00 AM">10:00 AM</option>
+                                <option value="1:30 PM">1:30 PM</option>
+                                <option value="5:00 PM">5:00 PM</option>
+                                <option value="8:30 PM">8:30 PM</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <!-- SCREEN -->
+                    <div class="screen-label">
+                        <span>SCREEN</span>
+                    </div>
+
+                    <!-- SEAT LAYOUT -->
+                    <div class="seat-layout" id="seatLayout"></div>
+
+                    <!-- SEAT LEGEND -->
+                    <div class="seat-legend">
+                        <span><i class="legend-seat available"></i> Available</span>
+                        <span><i class="legend-seat selected"></i> Selected</span>
+                        <span><i class="legend-seat occupied"></i> Occupied</span>
+                    </div>
+
+                    <p class="seat-note">Maximum 6 seats per booking.</p>
+
+                </div>
+
+                <!-- BOOKING SUMMARY -->
+                <aside class="booking-summary">
+
+                    <p class="eyebrow">YOUR ORDER</p>
+                    <h3>Booking Summary</h3>
+
+                    <div class="summary-line">
+                        <span>Movie</span>
+                        <strong id="summaryMovie">Not selected</strong>
+                    </div>
+
+                    <div class="summary-line">
+                        <span>Theatre</span>
+                        <strong id="summaryTheatre">CineMax - Mumbai</strong>
+                    </div>
+
+                    <div class="summary-line">
+                        <span>Showtime</span>
+                        <strong id="summaryTime">10:00 AM</strong>
+                    </div>
+
+                    <div class="summary-line">
+                        <span>Seats</span>
+                        <strong id="summarySeats">None</strong>
+                    </div>
+
+                    <!-- CUSTOMER NAME -->
+                    <div class="customer-input">
+                        <label for="customerName">Customer Name</label>
+                        <input type="text"
+                               id="customerName"
+                               class="form-control"
+                               placeholder="Enter your name"
+                               maxlength="100"
+                               autocomplete="name"
+                               required>
+                    </div>
+
+                    <!-- TOTAL AMOUNT -->
+                    <div class="total-line">
+                        <span>Total Amount</span>
+                        <strong>₹<span id="totalAmount">0</span></strong>
+                    </div>
+
+                    <!-- CONFIRM BOOKING -->
+                    <button type="button"
+                            class="btn main-btn w-100"
+                            onclick="confirmBooking()">
+                        Confirm Booking →
+                    </button>
+
+                    <p class="summary-note">
+                        Demo booking – no payment required.
+                    </p>
+
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING HISTORY -->
+    <section class="container section-space" id="history">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">YOUR ACTIVITY</p>
+                <h2>My Bookings</h2>
+            </div>
+        </div>
+
+        <div id="bookingHistory" class="history-list">
+            <p class="empty-message">
+                No bookings yet. Book your first movie!
+            </p>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <h4>CINE<span>BOOK</span></h4>
+            <p>Your cinema. Your experience.</p>
+            <small>© 2026 CINEBOOK. All rights reserved.</small>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>	
